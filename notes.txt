@@ -1,0 +1,35 @@
+1. Create a folder with the project name
+2. execute in the terminal: npx create react-app@latest pizza-menu
+3. Enter to the project directory and start the server: npm start
+4. Review core concepts: components, props and JSX
+5. Start the project from scratch
+6. delete all the files inside src folder
+7. Create a new file index.js in src folder
+8. in the index file add the necesy code, to render
+a hello world message:
+
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+
+function App() {
+    return <h1>Hello world in React!</h1>
+}
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+<React.StrictMode>
+    <App />
+</React.StrictMode>
+);
+9. Create a new branch to explain components concepts
+a component is Data + Logic + Appearance.
+10. Explain the component tree idea.
+ - Parent component
+ - Child component
+11. Cre
+
+
+
+
+
+
